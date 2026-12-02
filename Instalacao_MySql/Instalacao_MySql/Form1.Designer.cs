@@ -28,93 +28,132 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.button1 = new System.Windows.Forms.Button();
+            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Frm_Instalacao));
+            this.Lbl_Instalacao = new System.Windows.Forms.Label();
+            this.Lbl_Telefone = new System.Windows.Forms.Label();
+            this.Lbl_Cpf = new System.Windows.Forms.Label();
+            this.Lbl_Rg = new System.Windows.Forms.Label();
+            this.Lbl_DigiteNotificacao = new System.Windows.Forms.Label();
+            this.Txt_message = new System.Windows.Forms.TextBox();
+            this.Btn_Menssagem = new System.Windows.Forms.Button();
+            this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
+            this.maskedTextBox2 = new System.Windows.Forms.MaskedTextBox();
+            this.maskedTextBox3 = new System.Windows.Forms.MaskedTextBox();
+            this.notifyIcon1 = new System.Windows.Forms.NotifyIcon(this.components);
             this.SuspendLayout();
             // 
-            // label1
+            // Lbl_Instalacao
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(60, 72);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(677, 21);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Instalação do MySql: Botão direito no nome do projeto, Nuget, Procurar, My Sql In" +
+            this.Lbl_Instalacao.AutoSize = true;
+            this.Lbl_Instalacao.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_Instalacao.ForeColor = System.Drawing.Color.White;
+            this.Lbl_Instalacao.Location = new System.Drawing.Point(60, 72);
+            this.Lbl_Instalacao.Name = "Lbl_Instalacao";
+            this.Lbl_Instalacao.Size = new System.Drawing.Size(677, 21);
+            this.Lbl_Instalacao.TabIndex = 0;
+            this.Lbl_Instalacao.Text = "Instalação do MySql: Botão direito no nome do projeto, Nuget, Procurar, My Sql In" +
     "stalar";
             // 
-            // label2
+            // Lbl_Telefone
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(60, 156);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(80, 21);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Telefone:";
+            this.Lbl_Telefone.AutoSize = true;
+            this.Lbl_Telefone.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_Telefone.ForeColor = System.Drawing.Color.White;
+            this.Lbl_Telefone.Location = new System.Drawing.Point(60, 156);
+            this.Lbl_Telefone.Name = "Lbl_Telefone";
+            this.Lbl_Telefone.Size = new System.Drawing.Size(80, 21);
+            this.Lbl_Telefone.TabIndex = 1;
+            this.Lbl_Telefone.Text = "Telefone:";
             // 
-            // label3
+            // Lbl_Cpf
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(64, 200);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(42, 21);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "CPF:";
+            this.Lbl_Cpf.AutoSize = true;
+            this.Lbl_Cpf.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_Cpf.ForeColor = System.Drawing.Color.White;
+            this.Lbl_Cpf.Location = new System.Drawing.Point(64, 200);
+            this.Lbl_Cpf.Name = "Lbl_Cpf";
+            this.Lbl_Cpf.Size = new System.Drawing.Size(42, 21);
+            this.Lbl_Cpf.TabIndex = 2;
+            this.Lbl_Cpf.Text = "CPF:";
             // 
-            // label4
+            // Lbl_Rg
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(64, 243);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(35, 21);
-            this.label4.TabIndex = 3;
-            this.label4.Text = "RG:";
+            this.Lbl_Rg.AutoSize = true;
+            this.Lbl_Rg.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_Rg.ForeColor = System.Drawing.Color.White;
+            this.Lbl_Rg.Location = new System.Drawing.Point(64, 243);
+            this.Lbl_Rg.Name = "Lbl_Rg";
+            this.Lbl_Rg.Size = new System.Drawing.Size(35, 21);
+            this.Lbl_Rg.TabIndex = 3;
+            this.Lbl_Rg.Text = "RG:";
             // 
-            // label5
+            // Lbl_DigiteNotificacao
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(64, 374);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(169, 21);
-            this.label5.TabIndex = 4;
-            this.label5.Text = "Digite A Notificação:";
+            this.Lbl_DigiteNotificacao.AutoSize = true;
+            this.Lbl_DigiteNotificacao.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Lbl_DigiteNotificacao.ForeColor = System.Drawing.Color.White;
+            this.Lbl_DigiteNotificacao.Location = new System.Drawing.Point(64, 374);
+            this.Lbl_DigiteNotificacao.Name = "Lbl_DigiteNotificacao";
+            this.Lbl_DigiteNotificacao.Size = new System.Drawing.Size(169, 21);
+            this.Lbl_DigiteNotificacao.TabIndex = 4;
+            this.Lbl_DigiteNotificacao.Text = "Digite A Notificação:";
             // 
-            // textBox1
+            // Txt_message
             // 
-            this.textBox1.Location = new System.Drawing.Point(239, 309);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(369, 158);
-            this.textBox1.TabIndex = 5;
+            this.Txt_message.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Txt_message.Location = new System.Drawing.Point(239, 309);
+            this.Txt_message.Multiline = true;
+            this.Txt_message.Name = "Txt_message";
+            this.Txt_message.Size = new System.Drawing.Size(369, 158);
+            this.Txt_message.TabIndex = 5;
             // 
-            // button1
+            // Btn_Menssagem
             // 
-            this.button1.FlatAppearance.BorderColor = System.Drawing.Color.White;
-            this.button1.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
-            this.button1.FlatAppearance.MouseOverBackColor = System.Drawing.Color.White;
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.ForeColor = System.Drawing.Color.White;
-            this.button1.Location = new System.Drawing.Point(397, 503);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(103, 30);
-            this.button1.TabIndex = 6;
-            this.button1.Text = "Mensagem";
-            this.button1.UseVisualStyleBackColor = true;
+            this.Btn_Menssagem.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.Btn_Menssagem.FlatAppearance.BorderSize = 2;
+            this.Btn_Menssagem.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DarkGray;
+            this.Btn_Menssagem.FlatAppearance.MouseOverBackColor = System.Drawing.Color.White;
+            this.Btn_Menssagem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.Btn_Menssagem.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Btn_Menssagem.ForeColor = System.Drawing.Color.White;
+            this.Btn_Menssagem.Location = new System.Drawing.Point(397, 503);
+            this.Btn_Menssagem.Name = "Btn_Menssagem";
+            this.Btn_Menssagem.Size = new System.Drawing.Size(103, 30);
+            this.Btn_Menssagem.TabIndex = 6;
+            this.Btn_Menssagem.Text = "Mensagem";
+            this.Btn_Menssagem.UseVisualStyleBackColor = true;
+            this.Btn_Menssagem.Click += new System.EventHandler(this.Btn_Menssagem_Click);
+            // 
+            // maskedTextBox1
+            // 
+            this.maskedTextBox1.Location = new System.Drawing.Point(146, 157);
+            this.maskedTextBox1.Mask = "(00) 00000-0000";
+            this.maskedTextBox1.Name = "maskedTextBox1";
+            this.maskedTextBox1.Size = new System.Drawing.Size(87, 20);
+            this.maskedTextBox1.TabIndex = 7;
+            // 
+            // maskedTextBox2
+            // 
+            this.maskedTextBox2.Location = new System.Drawing.Point(112, 203);
+            this.maskedTextBox2.Mask = "000.000.000-00";
+            this.maskedTextBox2.Name = "maskedTextBox2";
+            this.maskedTextBox2.Size = new System.Drawing.Size(90, 20);
+            this.maskedTextBox2.TabIndex = 8;
+            // 
+            // maskedTextBox3
+            // 
+            this.maskedTextBox3.Location = new System.Drawing.Point(112, 243);
+            this.maskedTextBox3.Mask = "00.000.000-0";
+            this.maskedTextBox3.Name = "maskedTextBox3";
+            this.maskedTextBox3.Size = new System.Drawing.Size(80, 20);
+            this.maskedTextBox3.TabIndex = 9;
+            // 
+            // notifyIcon1
+            // 
+            this.notifyIcon1.Icon = ((System.Drawing.Icon)(resources.GetObject("notifyIcon1.Icon")));
+            this.notifyIcon1.Text = "notifyIcon1";
+            this.notifyIcon1.Visible = true;
             // 
             // Frm_Instalacao
             // 
@@ -122,15 +161,19 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
             this.ClientSize = new System.Drawing.Size(955, 562);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.maskedTextBox3);
+            this.Controls.Add(this.maskedTextBox2);
+            this.Controls.Add(this.maskedTextBox1);
+            this.Controls.Add(this.Btn_Menssagem);
+            this.Controls.Add(this.Txt_message);
+            this.Controls.Add(this.Lbl_DigiteNotificacao);
+            this.Controls.Add(this.Lbl_Rg);
+            this.Controls.Add(this.Lbl_Cpf);
+            this.Controls.Add(this.Lbl_Telefone);
+            this.Controls.Add(this.Lbl_Instalacao);
             this.Name = "Frm_Instalacao";
             this.Text = "Instalação do MySql";
+            this.Load += new System.EventHandler(this.Frm_Instalacao_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -138,13 +181,17 @@
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Label Lbl_Instalacao;
+        private System.Windows.Forms.Label Lbl_Telefone;
+        private System.Windows.Forms.Label Lbl_Cpf;
+        private System.Windows.Forms.Label Lbl_Rg;
+        private System.Windows.Forms.Label Lbl_DigiteNotificacao;
+        private System.Windows.Forms.TextBox Txt_message;
+        private System.Windows.Forms.Button Btn_Menssagem;
+        private System.Windows.Forms.MaskedTextBox maskedTextBox1;
+        private System.Windows.Forms.MaskedTextBox maskedTextBox2;
+        private System.Windows.Forms.MaskedTextBox maskedTextBox3;
+        private System.Windows.Forms.NotifyIcon notifyIcon1;
     }
 }
 

@@ -16,5 +16,15 @@ namespace Instalacao_MySql
         {
             InitializeComponent();
         }
+
+        private void Frm_Instalacao_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Btn_Menssagem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

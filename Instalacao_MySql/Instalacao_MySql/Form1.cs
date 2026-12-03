@@ -24,6 +24,12 @@ namespace Instalacao_MySql
 
         private void Btn_Menssagem_Click(object sender, EventArgs e)
         {
+            notifyIcon1.ShowBalloonTip(10, "Notificação", Txt_message.Text, ToolTipIcon.Warning);
+            Txt_message.Clear();
+        }
+
+        private void notifyIcon1_MouseDoubleClick(object sender, MouseEventArgs e)
+        {
 
         }
     }
